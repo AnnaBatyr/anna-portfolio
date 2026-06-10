@@ -1,0 +1,1 @@
+Place folder me.png next to these files with AnnaB.png and image1-8 inside.
