@@ -88,3 +88,133 @@ transition:all .35s ease;}
     color:#8d6d58;
     padding-right:120px;}
 @keyframes scroll{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+/* Floating Button */
+.floating-cta{
+
+position:fixed;
+
+bottom:28px;
+
+right:28px;
+
+z-index:99999;
+
+display:flex;
+
+align-items:center;
+
+gap:12px;
+
+padding:18px 30px;
+
+border-radius:999px;
+
+background:linear-gradient(135deg,#E7B8A2,#D89A7D);
+
+color:#fff;
+
+font-size:18px;
+
+font-weight:700;
+
+text-decoration:none;
+
+letter-spacing:.4px;
+
+box-shadow:
+0 12px 35px rgba(216,154,125,.45),
+0 0 25px rgba(255,220,200,.55);
+
+transition:all .35s ease;
+animation:floatCTA 3s ease-in-out infinite;}
+.floating-cta:hover{transform:translateY(-6px)
+scale(1.06);
+box-shadow:
+0 20px 50px rgba(216,154,125,.55),
+0 0 40px rgba(255,230,210,.8);}
+@keyframes floatCTA{
+
+0%{
+transform:translateY(0px);
+}50%{
+transform:translateY(-6px);}100%{
+transform:translateY(0px);}}
+@media(max-width:768px){.floating-cta{bottom:20px;right:15px;font-size:16px;padding:16px 22px;}}
+.online-dot{
+
+width:12px;
+
+height:12px;
+
+border-radius:50%;
+
+background:#7CFC00;
+
+box-shadow:
+0 0 10px #7CFC00,
+0 0 20px #7CFC00;
+animation:pulseDot 1.8s infinite;
+}
+@keyframes pulseDot{
+0%{
+transform:scale(1);
+opacity:1;
+}50%{
+transform:scale(1.4);
+opacity:.6;}
+100%{
+transform:scale(1);
+opacity:1;}}
+.right a{display:inline-block;}
+.right a img{cursor:pointer;transition:.3s;}.right a:hover img{transform:scale(1.02);}
+.insta-photo{
+position:relative;
+display:inline-block;
+text-decoration:none;
+}
+
+.insta-photo img{
+display:block;
+cursor:pointer;
+transition:.4s;
+}
+
+.insta-photo:hover img{
+transform:scale(1.03);
+filter:brightness(.82);
+}
+
+.insta-overlay{
+position:absolute;
+left:50%;
+bottom:25px;
+transform:translateX(-50%);
+background:rgba(255,255,255,.92);
+
+padding:14px 24px;
+
+border-radius:999px;
+
+font-size:18px;
+
+font-weight:700;
+
+color:#5b4740;
+
+box-shadow:0 12px 30px rgba(0,0,0,.15);
+
+opacity:0;
+
+transition:.35s;
+
+white-space:nowrap;
+
+pointer-events:none;
+
+}
+
+.insta-photo:hover .insta-overlay{
+
+opacity:1;
+
+}
